@@ -1,0 +1,57 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: tests and scorecard
+    runs-on: ubuntu-latest
+    env:
+      LLM_PROVIDER: none
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Unit and server tests
+        run: python -m pytest -q
+      - name: Scorecard (33 recorded calls)
+        run: python scorecard.py
+      - name: Simulated phone call through the Twilio code path
+        run: python simulate_call.py --script --rules
+
+  web:
+    name: page builds
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+        working-directory: web
+      - name: Type check and build
+        run: npm run build
+        working-directory: web
+
+  container:
+    name: container builds and answers
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t closing-check .
+      - name: Start and check health
+        run: |
+          docker run -d --name cc -p 8000:8000 closing-check
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8000/api/health && exit 0; sleep 1; done
+          docker logs cc; exit 1
