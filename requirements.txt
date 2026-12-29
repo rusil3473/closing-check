@@ -1,0 +1,8 @@
+fastapi==0.141.1
+uvicorn==0.54.0
+websockets==16.1.1   # WebSocket support for uvicorn: the phone relay and the browser call need it
+pydantic==2.13.3
+httpx==0.29.0
+python-multipart==0.0.32  # form parsing: Twilio webhooks post forms
+edge-tts==7.3.1      # browser voices (default VOICE_PROVIDER=edge)
+pytest==9.1.1        # tests only
