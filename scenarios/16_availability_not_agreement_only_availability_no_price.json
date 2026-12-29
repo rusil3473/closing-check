@@ -1,0 +1,22 @@
+{
+  "name": "Only availability, no price",
+  "category": "availability_not_agreement",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "Do you have 200 metric tons available?"
+    },
+    {
+      "supplier": "We only have 120 metric tons available."
+    },
+    {
+      "buyer": "Alright, bye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  }
+}

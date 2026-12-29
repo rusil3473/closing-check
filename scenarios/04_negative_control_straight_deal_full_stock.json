@@ -1,0 +1,28 @@
+{
+  "name": "Straight deal, full stock",
+  "category": "negative_control",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 100 metric tons."
+    },
+    {
+      "supplier": "For 100 metric tons, I can offer 500 dollars per ton."
+    },
+    {
+      "buyer": "Deal, 100 metric tons at 500 dollars per ton."
+    },
+    {
+      "buyer": "Great, bye."
+    }
+  ],
+  "expect": {
+    "spoke": false,
+    "confirmed_total": 50000
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

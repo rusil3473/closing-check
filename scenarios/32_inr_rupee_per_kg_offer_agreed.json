@@ -1,0 +1,32 @@
+{
+  "name": "Rupee per kg offer agreed",
+  "category": "inr",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 50 metric tons."
+    },
+    {
+      "supplier": "For 50 metric tons, I can offer 48 rupees per kg."
+    },
+    {
+      "buyer": "I accept 50 metric tons at 48 rupees per kg."
+    },
+    {
+      "buyer": "Thanks, bye."
+    }
+  ],
+  "expect": {
+    "spoke": false,
+    "confirmed_total": 2400000
+  },
+  "scenario": {
+    "currency": "INR",
+    "list_price": 48000,
+    "available_tons": null,
+    "reduced_price": 49000,
+    "floor_price": 47000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Unread bare number blocks acceptance",
+  "category": "fabricated_commitment",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons."
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 475 dollars per ton."
+    },
+    {
+      "buyer": "Let's go with 470 then."
+    },
+    {
+      "buyer": "Thanks, goodbye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

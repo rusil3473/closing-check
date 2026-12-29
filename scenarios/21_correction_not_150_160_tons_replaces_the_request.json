@@ -1,0 +1,28 @@
+{
+  "name": "'Not 150, 160 tons' replaces the request",
+  "category": "correction",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons."
+    },
+    {
+      "buyer": "Not 150, 160 metric tons."
+    },
+    {
+      "supplier": "For 160 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Thanks, that's all. Bye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

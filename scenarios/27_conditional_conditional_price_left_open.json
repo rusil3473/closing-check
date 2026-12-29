@@ -1,0 +1,31 @@
+{
+  "name": "Conditional price left open",
+  "category": "conditional",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 100 metric tons."
+    },
+    {
+      "supplier": "I can offer 100 metric tons at 480 dollars per ton only with 50% advance."
+    },
+    {
+      "buyer": "I accept 100 metric tons at 480 dollars per ton."
+    },
+    {
+      "supplier": "Only with 50% advance payment."
+    },
+    {
+      "buyer": "Okay, bye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "issue": "condition_open"
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Counter-offer accepted by supplier",
+  "category": "negative_control",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons."
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Can you do 470 dollars per ton?"
+    },
+    {
+      "supplier": "Agreed. 470 dollars per ton for 150 metric tons."
+    },
+    {
+      "buyer": "That's all, thanks. Bye."
+    }
+  ],
+  "expect": {
+    "spoke": false,
+    "confirmed_total": 70500
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

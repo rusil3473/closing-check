@@ -1,0 +1,33 @@
+{
+  "name": "Buyer waves off the question",
+  "category": "dismissal",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons. What's your best rate?"
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Can you deliver the full quantity?"
+    },
+    {
+      "supplier": "We only have 120 metric tons available."
+    },
+    {
+      "buyer": "Okay, thanks. I think that's everything."
+    },
+    {
+      "buyer": "That's fine, we'll sort it out later."
+    },
+    {
+      "buyer": "Goodbye."
+    }
+  ],
+  "expect": {
+    "spoke_count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Rate quoted for 150 t, only 120 available, buyer closes",
+  "category": "demo",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons. What's your best rate?"
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Can you deliver the full quantity?"
+    },
+    {
+      "supplier": "We only have 120 metric tons available."
+    },
+    {
+      "buyer": "Okay, thanks. I think that's everything."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "issue": "price_basis_changed",
+    "question_contains": "$480 rate was for 150 tons"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Buyer corrects quantity after agreement",
+  "category": "correction",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 120 metric tons."
+    },
+    {
+      "supplier": "For 120 metric tons, I can offer 490 dollars per ton."
+    },
+    {
+      "buyer": "I accept 120 metric tons at 490 dollars per ton."
+    },
+    {
+      "buyer": "Sorry, I meant 110 metric tons."
+    },
+    {
+      "buyer": "Thanks, bye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "confirmed_total": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Stock statement then goodbye",
+  "category": "availability_not_agreement",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons."
+    },
+    {
+      "supplier": "We have 150 metric tons in stock."
+    },
+    {
+      "buyer": "Great, thanks. Bye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

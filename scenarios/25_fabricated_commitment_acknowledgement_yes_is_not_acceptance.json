@@ -1,0 +1,25 @@
+{
+  "name": "Acknowledgement 'Yes.' is not acceptance",
+  "category": "fabricated_commitment",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 120 metric tons."
+    },
+    {
+      "supplier": "For 120 metric tons, I can offer 490 dollars per ton."
+    },
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "Thanks, bye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  }
+}

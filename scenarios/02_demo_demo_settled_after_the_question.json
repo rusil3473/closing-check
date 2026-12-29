@@ -1,0 +1,42 @@
+{
+  "name": "Demo settled after the question",
+  "category": "demo",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons. What's your best rate?"
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Can you deliver the full quantity?"
+    },
+    {
+      "supplier": "We only have 120 metric tons available."
+    },
+    {
+      "buyer": "Okay, thanks. I think that's everything."
+    },
+    {
+      "supplier": "For 120 metric tons, I can offer 490 dollars per ton."
+    },
+    {
+      "buyer": "I accept 120 metric tons at 490 dollars per ton."
+    },
+    {
+      "supplier": "Confirmed. Thank you."
+    },
+    {
+      "buyer": "Thanks. Goodbye."
+    }
+  ],
+  "expect": {
+    "spoke_count": 1,
+    "confirmed_total": 58800,
+    "quantity_status": "agreed",
+    "price_status": "agreed"
+  }
+}

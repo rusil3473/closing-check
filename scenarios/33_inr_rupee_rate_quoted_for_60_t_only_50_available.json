@@ -1,0 +1,33 @@
+{
+  "name": "Rupee rate quoted for 60 t, only 50 available",
+  "category": "inr",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 60 metric tons."
+    },
+    {
+      "supplier": "For 60 metric tons, I can offer 48000 rupees per ton."
+    },
+    {
+      "supplier": "We only have 50 metric tons available."
+    },
+    {
+      "buyer": "Okay, that's everything."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "issue": "price_basis_changed",
+    "question_contains": "₹48,000"
+  },
+  "scenario": {
+    "currency": "INR",
+    "list_price": 48000,
+    "available_tons": 50,
+    "reduced_price": 49000,
+    "floor_price": 47000
+  }
+}

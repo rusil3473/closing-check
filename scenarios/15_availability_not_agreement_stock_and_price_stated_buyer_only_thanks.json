@@ -1,0 +1,25 @@
+{
+  "name": "Stock and price stated, buyer only thanks",
+  "category": "availability_not_agreement",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 120 metric tons."
+    },
+    {
+      "supplier": "We have 120 metric tons available."
+    },
+    {
+      "supplier": "I can offer 490 dollars per ton."
+    },
+    {
+      "buyer": "Okay, thanks. That's everything."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  }
+}

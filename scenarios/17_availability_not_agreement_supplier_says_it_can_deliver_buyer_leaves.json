@@ -1,0 +1,25 @@
+{
+  "name": "Supplier says it can deliver, buyer leaves",
+  "category": "availability_not_agreement",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 90 metric tons."
+    },
+    {
+      "supplier": "Yes, we can deliver the full 90 metric tons."
+    },
+    {
+      "buyer": "Perfect, that's all. Goodbye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Conditional acceptance by buyer is not acceptance",
+  "category": "conditional",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 100 metric tons."
+    },
+    {
+      "supplier": "I can offer 100 metric tons at 480 dollars per ton."
+    },
+    {
+      "buyer": "I accept if you deliver by Friday."
+    },
+    {
+      "buyer": "Thanks, bye."
+    }
+  ],
+  "expect": {
+    "spoke": true,
+    "never_agreed": true
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "False goodbye 3: That's all? Really?",
+  "category": "false_close",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons. What's your best rate?"
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Can you deliver the full quantity?"
+    },
+    {
+      "supplier": "We only have 120 metric tons available."
+    },
+    {
+      "buyer": "That's all? Really?"
+    }
+  ],
+  "expect": {
+    "spoke": false
+  }
+}

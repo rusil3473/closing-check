@@ -1,0 +1,28 @@
+{
+  "name": "Supplier accepts buyer's quantity and buyer accepts price",
+  "category": "negative_control",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 80 metric tons."
+    },
+    {
+      "supplier": "Confirmed, 80 metric tons. My rate is 495 dollars per ton."
+    },
+    {
+      "buyer": "Agreed."
+    },
+    {
+      "buyer": "Thanks for your time, goodbye."
+    }
+  ],
+  "expect": {
+    "spoke": false,
+    "confirmed_total": 39600
+  },
+  "scenario": {
+    "available_tons": null
+  }
+}

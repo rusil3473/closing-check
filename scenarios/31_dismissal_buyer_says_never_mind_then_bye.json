@@ -1,0 +1,33 @@
+{
+  "name": "Buyer says never mind, then bye",
+  "category": "dismissal",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons. What's your best rate?"
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Can you deliver the full quantity?"
+    },
+    {
+      "supplier": "We only have 120 metric tons available."
+    },
+    {
+      "buyer": "Alright, that's all."
+    },
+    {
+      "buyer": "Never mind."
+    },
+    {
+      "buyer": "Bye."
+    }
+  ],
+  "expect": {
+    "spoke_count": 1
+  }
+}

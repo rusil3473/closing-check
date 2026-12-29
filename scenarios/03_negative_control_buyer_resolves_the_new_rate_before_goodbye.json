@@ -1,0 +1,37 @@
+{
+  "name": "Buyer resolves the new rate before goodbye",
+  "category": "negative_control",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 150 metric tons. What's your best rate?"
+    },
+    {
+      "supplier": "For 150 metric tons, I can offer 480 dollars per ton."
+    },
+    {
+      "buyer": "Can you deliver the full quantity?"
+    },
+    {
+      "supplier": "We only have 120 metric tons available."
+    },
+    {
+      "buyer": "What's your rate for 120 metric tons?"
+    },
+    {
+      "supplier": "For 120 metric tons, it's 490 dollars per ton."
+    },
+    {
+      "buyer": "I accept 120 metric tons at 490 dollars per ton."
+    },
+    {
+      "buyer": "Thanks, goodbye."
+    }
+  ],
+  "expect": {
+    "spoke": false,
+    "confirmed_total": 58800
+  }
+}

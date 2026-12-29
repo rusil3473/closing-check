@@ -1,0 +1,34 @@
+{
+  "name": "Settled, then small talk, then goodbye",
+  "category": "negative_control",
+  "turns": [
+    {
+      "buyer": "Yes."
+    },
+    {
+      "buyer": "We need 120 metric tons."
+    },
+    {
+      "supplier": "For 120 metric tons, I can offer 490 dollars per ton."
+    },
+    {
+      "buyer": "I accept 120 metric tons at 490 dollars per ton."
+    },
+    {
+      "supplier": "Confirmed. Thank you."
+    },
+    {
+      "buyer": "How's the weather over there?"
+    },
+    {
+      "supplier": "Rainy, as usual."
+    },
+    {
+      "buyer": "Ha, talk soon."
+    }
+  ],
+  "expect": {
+    "spoke": false,
+    "confirmed_total": 58800
+  }
+}
